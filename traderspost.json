@@ -1,0 +1,13 @@
+{
+    "name": "traderspost-csharp-server",
+    "description": "The server of a trading app on TradersPost, in C#",
+    "server": {
+        "language": "csharp",
+        "folder": ".",
+        "install": ["dotnet", "restore"],
+        "start": ["dotnet", "run", "--project", "src/App"],
+        "demo": ["dotnet", "run", "--project", "src/App", "--", "--demo"],
+        "test": ["dotnet", "test"],
+        "nameIn": ["src/App/Server.cs", "README.md"]
+    }
+}
