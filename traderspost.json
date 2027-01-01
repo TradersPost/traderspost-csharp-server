@@ -8,6 +8,6 @@
         "start": ["dotnet", "run", "--project", "src/App"],
         "demo": ["dotnet", "run", "--project", "src/App", "--", "--demo"],
         "test": ["dotnet", "test"],
-        "nameIn": ["src/App/Server.cs", "README.md"]
+        "nameIn": ["src/App/MyApp.cs", "src/App/Settings.cs", "README.md"]
     }
 }
