@@ -2,13 +2,28 @@
   "version": 1,
   "dependencies": {
     "net10.0": {
+      "Npgsql": {
+        "type": "Direct",
+        "requested": "[10.0.4, )",
+        "resolved": "10.0.4",
+        "contentHash": "m2VCpcU9MKD8lLxTn+YaNIRWd+Gz3y/9wIaM+2ifDF24xZ2Kvvjx4CDB2BIgobr1Gj6a/gsdmfz1sQ+kmd7liw=="
+      },
       "TradersPost": {
         "type": "Direct",
-        "requested": "[0.6.0, )",
-        "resolved": "0.6.0",
-        "contentHash": "s8UokGwsAFLpmed5T0/zedPNw7VHDxfhC9dtU+edHW3vE6fyB1J8V7YcCbps3GzWd7ODUh3JgOUKNwIqPflT5g==",
+        "requested": "[0.7.0, )",
+        "resolved": "0.7.0",
+        "contentHash": "d3PAfpdB7n4Nbq6apZiSPWxqp30FInIXBc96j2sqLxTOt66rnwHQ0k59U9F2yIM5xC6yrJ6frvZXDDigPgDiJQ==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.3"
+        }
+      },
+      "TradersPost.Relay": {
+        "type": "Direct",
+        "requested": "[0.1.0, )",
+        "resolved": "0.1.0",
+        "contentHash": "00L2wAjV8f/hLexOFSz+XXU24bKoNXToKPAmI3QnMowt7EuSgZP6pLbN4jgJPUpw01XFpCNdd2P4OVp9RKNn6w==",
+        "dependencies": {
+          "TradersPost": "0.7.0"
         }
       },
       "Newtonsoft.Json": {

@@ -44,8 +44,16 @@
       },
       "Microsoft.Extensions.DependencyInjection.Abstractions": {
         "type": "Transitive",
-        "resolved": "8.0.2",
-        "contentHash": "3iE7UF7MQkCv1cxzCahz+Y/guQbTqieyxyaWKhrRO91itI9cOKO76OHeQDahqG4MmW5umr3CcCvGmK92lWNlbg=="
+        "resolved": "10.0.0",
+        "contentHash": "L3AdmZ1WOK4XXT5YFPEwyt0ep6l8lGIPs7F5OOBZc77Zqeo01Of7XXICy47628sdVl0v/owxYJTe86DTgFwKCA=="
+      },
+      "Microsoft.Extensions.Logging.Abstractions": {
+        "type": "Transitive",
+        "resolved": "10.0.0",
+        "contentHash": "FU/IfjDfwaMuKr414SSQNTIti/69bHEMb+QKrskRb26oVqpx3lNFXMjs/RC9ZUuhBhcwDM2BwOgoMw+PZ+beqQ==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0"
+        }
       },
       "Microsoft.Testing.Extensions.Telemetry": {
         "type": "Transitive",
@@ -100,6 +108,14 @@
         "resolved": "13.0.3",
         "contentHash": "HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ=="
       },
+      "Npgsql": {
+        "type": "Transitive",
+        "resolved": "10.0.4",
+        "contentHash": "m2VCpcU9MKD8lLxTn+YaNIRWd+Gz3y/9wIaM+2ifDF24xZ2Kvvjx4CDB2BIgobr1Gj6a/gsdmfz1sQ+kmd7liw==",
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.0"
+        }
+      },
       "System.Security.AccessControl": {
         "type": "Transitive",
         "resolved": "6.0.1",
@@ -107,11 +123,19 @@
       },
       "TradersPost": {
         "type": "Transitive",
-        "resolved": "0.6.0",
-        "contentHash": "s8UokGwsAFLpmed5T0/zedPNw7VHDxfhC9dtU+edHW3vE6fyB1J8V7YcCbps3GzWd7ODUh3JgOUKNwIqPflT5g==",
+        "resolved": "0.7.0",
+        "contentHash": "d3PAfpdB7n4Nbq6apZiSPWxqp30FInIXBc96j2sqLxTOt66rnwHQ0k59U9F2yIM5xC6yrJ6frvZXDDigPgDiJQ==",
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
           "Newtonsoft.Json": "13.0.3"
+        }
+      },
+      "TradersPost.Relay": {
+        "type": "Transitive",
+        "resolved": "0.1.0",
+        "contentHash": "00L2wAjV8f/hLexOFSz+XXU24bKoNXToKPAmI3QnMowt7EuSgZP6pLbN4jgJPUpw01XFpCNdd2P4OVp9RKNn6w==",
+        "dependencies": {
+          "TradersPost": "0.7.0"
         }
       },
       "xunit.analyzers": {
@@ -185,7 +209,9 @@
       "app": {
         "type": "Project",
         "dependencies": {
-          "TradersPost": "[0.6.0, )"
+          "Npgsql": "[10.0.4, )",
+          "TradersPost": "[0.7.0, )",
+          "TradersPost.Relay": "[0.1.0, )"
         }
       }
     }
